@@ -1,0 +1,241 @@
+/* ===== GLOBAL ===== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Be Vietnam Pro", sans-serif;
+  background-color: #f5f5f5;
+}
+
+/* ===== NAVBAR ===== */
+.top-menu {
+  display: flex;
+  align-items: center;
+  padding: 15px 30px;
+  background-color: #222;
+  color: white;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 20px;
+}
+
+/* Right side menu */
+.menu-right {
+  display: flex;
+  gap: 25px;
+  margin-left: auto;
+}
+
+/* Menu items */
+.menu-item {
+  position: relative;
+  cursor: pointer;
+}
+
+/* Button-style items */
+.dropdown-btn {
+  display: inline-block;
+  background-color: #220;
+  color: white;
+  padding: 10px 16px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+/* Sign in matches button size */
+.menu-item:not(.dropdown) {
+  padding: 10px 16px;
+  border-radius: 4px;
+}
+
+/* Hover effect */
+.menu-item:hover,
+.dropdown-btn:hover {
+  background-color: #333;
+}
+
+/* ===== DROPDOWN ===== */
+.dropdown-content {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: white;
+  min-width: 180px;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.25);
+  z-index: 1000;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.dropdown-content a {
+  display: block;
+  padding: 10px 14px;
+  text-decoration: none;
+  color: #222;
+  font-size: 14px;
+}
+
+.dropdown-content a:hover {
+  background-color: #f1f1f1;
+}
+
+/* Show dropdown on hover */
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+/* ===== HERO SECTION ===== */
+.hero {
+  position: relative;
+  height: 80vh;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+  color: white;
+
+  /* Replace with your Canva image */
+  background-image: url("https://i.imgur.com/9fz89Iz.png");
+  background-size: cover;
+  background-position: center;
+}
+
+/* Dark overlay */
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.55);
+}
+
+/* Keep text above overlay */
+.hero > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* Hero text */
+.main-title {
+  font-size: 64px;
+  margin: 0;
+}
+
+.subtitle-title {
+  font-size: 22px;
+  margin-top: 10px;
+  font-weight: 400;
+}
+
+/* ===== COURSES SECTION (FIXED PROPERLY) ===== */
+.course {
+  width: 100vw;
+  margin-left: calc(-50vw + 50%);
+  padding: 120px 60px;
+  color: white;
+  margin-bottom: 20px; /* 👈 small gap */
+}
+
+.course h2 {
+  font-size: 3rem;
+  margin-bottom: 25px;
+}
+
+.course h3 {
+  font-size: 1.2rem;
+  font-weight: 400;
+  max-width: 900px;
+  line-height: 1.7;
+}
+
+/* Stronger colors */
+.biology {
+  background-color: #2e8b57; /* deep green */
+}
+
+.chemistry {
+  background-color: #d4a017; /* strong yellow/gold */
+}
+
+.physics {
+  background-color: #b22222; /* deep red */
+}
+
+/* ===== PIXEL / BOXY BUTTON ===== */
+.learn-btn {
+  display: inline-block;
+  margin-top: 35px;
+  padding: 14px 32px;
+
+  background-color: #ffffff;
+  color: #111;
+
+  text-decoration: none;
+  font-weight: 700;
+  text-transform: uppercase;
+
+  border: 4px solid #000;
+  border-radius: 0; /* boxy */
+  box-shadow: 4px 4px 0 #000;
+
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.learn-btn:hover {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0 #000;
+}
+
+/* ===== PIXEL TITLE ===== */
+.main-title {
+  font-family: "Press Start 2P", monospace;
+  font-size: 56px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+}
+
+/* ===== ABOUT US SECTION ===== */
+.about-us {
+  max-width: 1000px;
+  margin: 120px auto;
+  padding: 20 30px;
+  text-align: center;
+}
+
+.about-us h2 {
+  font-size: 2.8rem;
+  margin-bottom: 30px;
+}
+
+.about-us p {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  margin-bottom: 20px;
+  color: #105;
+}
+
+.about-us {
+  background-image: url("https://media.istockphoto.com/id/1256313468/vector/adventure-map-pixel-game-green-nature-vector.jpg?s=612x612&w=0&k=20&c=5hSUaWNzTe5Vq_f_bGd_fmQssitFx3LIuNT7pq-wivg=");
+  background-color: #1c1c1c;
+}
+
+
+.about-us::before {
+  pointer-events:none;
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.about-us > * {
+  position: relative;
+  z-index: 1;
+}
